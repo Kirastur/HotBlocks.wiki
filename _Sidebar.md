@@ -9,4 +9,5 @@
 * [[API]]
 > * [[ConfigManager]]
 > * [[WorldManager]]
+> * [[ModificationManager 1]]
 * [[Custom Events]]
