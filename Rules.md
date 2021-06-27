@@ -1,11 +1,11 @@
-A rule is a set of conditions and actions which define a _modification_.
+A rule is a set of conditions and actions which defines a _modification_.
 
 # worlds
 This filters the rule to only worlds matching the given regex.
 
     worlds: <Regex-Expression>
 
-The Regex must start with "^". This is usefull if you have more instances of the game running at the same time and are generating the worlds dynamically. If you have a good naming-schema to e.g. name all game-worlds "game-1", "game-2" etc. and the finalization words (Winners podium, graveyard) "end-1", "end-2" etc. then you can use the following example:
+The Regex must start with "^". This is usefull if you have more instances of the game running at the same time and are generating the worlds dynamically. If you have a good naming-schema to e.g. name all game-worlds "game-1", "game-2" etc. and the finalization worlds (Winners podium, graveyard) "end-1", "end-2" etc. then you can use the following example:
 
     worlds: ^game
 
@@ -66,10 +66,10 @@ The Pitch of the sound.
 
     Pitch: <numeric value of type "float">
 
-The default is "0".
+The default is "0.0".
 
 ## continueModify
-Define if after a modification the target block should instalnty checked for mathcing rules.
+Define if after a modification the target block should instantty checked again for matching rules.
 
     continueModify: <true|false>
 
