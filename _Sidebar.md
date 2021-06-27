@@ -4,3 +4,4 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+* [[Rules]]
