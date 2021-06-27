@@ -8,4 +8,5 @@
 * [[Ruleset]]
 * [[API]]
 > * [[ConfigManager]]
+> * [[WorldManager]]
 * [[Custom Events]]
