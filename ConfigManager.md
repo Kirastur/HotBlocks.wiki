@@ -8,4 +8,4 @@ Sets a new path where to load the ruleset from. You must call "reload" afterward
 
 ## reload
     public void reload() throws HotBlocksException
-Reloads the complete ruleset with all rules from configuration. The old ruleset is thrown away if successfull.
+Reloads the complete ruleset with all rules from configuration. The old ruleset is thrown away if successfull. This is the same as the `/hotblocks disable <worldname>` command.
