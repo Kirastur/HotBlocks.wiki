@@ -31,10 +31,10 @@ The block must match the given material to get modified.
 
     fromMaterial: <MaterialName>
 
-A list of possible materials can be fond on the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). This parameter is mandantory. You cannot use Regex or placeholders. If you want to modify two different materials, you must setup two rules for it.
+A list of possible materials can be fond in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). This parameter is mandantory. You cannot use Regex or placeholders. If you want to modify two different materials, you must setup two rules for it.
 
 ## toMaterial
-The material the block should transformed to 
+The material the block should transformed to.
 
     toMaterial: <MaterialName>
 
@@ -45,9 +45,34 @@ The wait-time between the player steps on the block and the block gets modified.
 
     Lifetime: <Number of Ticks as Integer>
 
-The wait-time (or remaining Lifetime) of the block is given in _Ticks_. A tick is a base unit in minecraft and represents 1/20 of a second. If this value is obmitted, the default Lifetime is taken, which is 20 Ticks (1 Second).
+The wait-time (or remaining Lifetime) of the block is given in _Ticks_. A tick is a base unit in minecraft and represents 1/20 of a second. If this value is obmitted, the default Lifetime is taken, which is 20 Ticks (1 Second). Minimum Lifetime is "1".
 
+## Sound
+The sound which should be played when the block gets modified.
 
+    Sound: <SoundName>
 
+A list of possible sounds can be found in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html). The sound is played when the blocks gets modified, not when the player steps on the block.
 
+## Volume
+The Volume of the sound.
 
+    Volume: <numeric value of type "float">
+
+The default is "1.0"
+
+## Pitch
+The Pitch of the sound.
+
+    Pitch: <numeric value of type "float">
+
+The default is "0".
+
+## continueModify
+Define if after a modification the target block should instalnty checked for mathcing rules.
+
+    continueModify: <true|false>
+
+Sometimes you want a chain of modification, e.g. blue concrete => yellow concrete => red concrete => AIR.
+
+For this you had to define three rules, one for each color. Then you must set the "continueModify" Flag to true, so that after the blue concrete has turned into yellow concrete then the yellow concrete rule gets triggered automatically (without another player stepping on the yellow concrete) to turn it into red concrete and so on.
