@@ -5,3 +5,4 @@
 * [[Permissions]]
 * [[Configuration]]
 * [[Rules]]
+* [[Ruleset]]
