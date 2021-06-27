@@ -7,4 +7,5 @@
 * [[Rules]]
 * [[Ruleset]]
 * [[API]]
+> * [[ConfigManager]]
 * [[Custom Events]]
