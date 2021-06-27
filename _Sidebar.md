@@ -1,2 +1,3 @@
 [[Home]]
 * [[Overview]]
+* [[Plugin Prerequisits]]
