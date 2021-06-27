@@ -8,3 +8,12 @@ The exception contains three informational elements:
 * An additional parameter (e.g. a nonparseable Regex)
 
 You can simply use `<Exception>.getMessage()` to get a full message String containing all three elements.
+
+## Example
+    try {
+        hotBlocksAPI.reload();
+    } catch (HotBlocksException e) {
+        plugin.getLogger().warning("ERROR: " + e.getMessage());
+    }
+
+
