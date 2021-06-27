@@ -26,6 +26,28 @@ This is a filter where you can define that only player having a given permission
 
 Sometimes you want not all players to trigger modifications. If a player is dead and was ported back to the game as spectator, he should not interact with the blocks. For this you give all active (living) players the permission and remove it on death.
 
+## fromMaterial
+The block must match the given material to get modified.
+
+    fromMaterial: <MaterialName>
+
+A list of possible materials can be fond on the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). This parameter is mandantory. You cannot use Regex or placeholders. If you want to modify two different materials, you must setup two rules for it.
+
+## toMaterial
+The material the block should transformed to 
+
+    toMaterial: <MaterialName>
+
+If the target material is obmitted, the block is transformed to "AIR" which means the blocks gets removed. 
+
+## Lifetime
+The wait-time between the player steps on the block and the block gets modified.
+
+    Lifetime: <Number of Ticks as Integer>
+
+The wait-time (or remaining Lifetime) of the block is given in _Ticks_. A tick is a base unit in minecraft and represents 1/20 of a second. If this value is obmitted, the default Lifetime is taken, which is 20 Ticks (1 Second).
+
+
 
 
 
