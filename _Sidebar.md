@@ -3,3 +3,4 @@
 * [[Plugin Prerequisits]]
 * [[Commands]]
 * [[Permissions]]
+* [[Configuration]]
