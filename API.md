@@ -1,17 +1,6 @@
-public Set<ConfigRule> getRules()
-public void setConfig (Plugin newPlugin, String newConfigPath)
-public void reload() throws HotBlocksException
-public Set<World> getActiveWorlds()
-public boolean isActiveWorld(World world)
-public void addWorld(World world)
-public void removeWorld(World world)
-public Modification findModification(Location location)
-public boolean isLocationModifying(Location location)
-public Set<Modification> getModifications()
-public int getModificationCount()
-public boolean addModification(Player player, Location location, ConfigRule rule)
-public boolean removeModification(Location location)
-public boolean checkLocation(Location location)
-public int checkPlayer(Player player, Location targetLocation)
-public int checkWorld(World world)
-public int cancelWorld(World world)
+Getting the API object
+Before you can use the HotBlocksAPI, you must fetch the HotBlocksAPI-Object first.
+
+    HotBlocksAPI hbAPI = HotBlocksProvider.getAPI();
+
+Internally the plugin is divided into sections called "Managers". The HotBlocksAPI is a comprehensive function-library presenting access to all the functions exported by the different managers.
