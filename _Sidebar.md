@@ -13,3 +13,4 @@
 > * [[ModificationManager 2]]
 > * [[Exceptions]]
 > * [[Events]]
+* [[Java Example]]
