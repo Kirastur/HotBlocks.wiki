@@ -1,4 +1,4 @@
-Welcome to the main documentation of LibSequence
+Welcome to the main documentation of HotBlocks
 
 This is a plugin for bukkit/spigot minecraft server.
 
