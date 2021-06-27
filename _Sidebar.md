@@ -10,4 +10,5 @@
 > * [[ConfigManager]]
 > * [[WorldManager]]
 > * [[ModificationManager 1]]
+> * [[ModificationManager 2]]
 * [[Custom Events]]
