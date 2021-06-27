@@ -13,9 +13,12 @@ Actions can be:
 * A sound whick should be played (SoundName, Volume and Pitch)
 * A flag, if the targed material should tested instantly for another modification
 
-# Ruleset
+## Ruleset
 There can be more than one rule defined. Every time a check is performed (e.g. the player steps on the block), the block is tested against all rules. Rules must not overlap, this means for a given block only one rule can match.
 
 A ruleset is the complete list of rules. There can be only one ruleset active. Per default, the ruleset is loaded from the HotBlocks plugin configuration file, but with API-commands you can point them to another place.
+
+## HotBlocks Plugin configration file
+Except from the default Ruleset there are no other configuration parameters avail.
 
 
