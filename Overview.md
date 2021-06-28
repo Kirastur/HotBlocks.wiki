@@ -37,4 +37,6 @@ If you want to build a minigame on top of this I suggest to look at [BetonQuest]
 
 As a result you will see that the blue concrete block will turn red and then vanishes.
 
+_This is only an example you can use with the default settings. You are free to define your own rules._
+
 
