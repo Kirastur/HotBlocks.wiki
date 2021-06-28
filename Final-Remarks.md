@@ -2,7 +2,7 @@
 There is no auto-update for this plugin.
 
 ## Privacy
-The plugin uses bstats to collect statistical data. This contains:
+The plugin uses _bstats_ to collect statistical data. This contains:
 
 * Number of players online
 * Minecraft server typ, name and version
