@@ -10,7 +10,7 @@ The plugin uses _bstats_ to collect statistical data. This contains:
 * Operating system type and version
 * Number of CPU Cores
 
-This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org/ for more information.
+This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org for more information.
 
 ## Support
 For support please contact us at discord https://discord.gg/MBJjqUHQHR
