@@ -1,4 +1,4 @@
-Getting the API object
+## Getting the API object
 Before you can use the HotBlocksAPI, you must fetch the HotBlocksAPI-Object first.
 
     HotBlocksAPI hbAPI = HotBlocksProvider.getAPI();
