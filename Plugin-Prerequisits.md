@@ -5,6 +5,6 @@ LuckPerms as a permission system is recommended, but not a strict requirement (w
 We further suggest to have a look at the following plugins:
 
 * [BetonQuest](https://www.spigotmc.org/resources/betonquest.2117)
-* [Advanced WorldSlimeManager](https://www.spigotmc.org/resources/advanced-slimeworldmanager.87209)
+* [Advanced SlimeWorldManager](https://www.spigotmc.org/resources/advanced-slimeworldmanager.87209)
 * [LibSequence](https://www.spigotmc.org/resources/libsequence.90664)
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard)
