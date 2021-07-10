@@ -1,6 +1,6 @@
 A rule is a set of conditions and actions which defines a _modification_.
 
-# worlds
+## worlds
 This filters the rule to only worlds matching the given regex.
 
     worlds: <Regex-Expression>
