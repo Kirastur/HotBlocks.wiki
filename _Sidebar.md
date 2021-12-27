@@ -8,6 +8,7 @@
 * [[Ruleset]]
 * [[Business Logic]]
 * [[API]]
+> * [[Coordinates]]
 > * [[ConfigManager]]
 > * [[WorldManager]]
 > * [[ModificationManager 1]]
