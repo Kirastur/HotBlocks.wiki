@@ -1,12 +1,12 @@
 ### /hotblocks enable _worldname_
 Enables the HotBlock feature for the given world. When the HotBlock feature is enabled, the plugin monitors the player's movement and triggers a _modification_ when the player walks over a matching block.
 
-This feature is disabled by default, so you must enable it first before move-initiated modifications are active.
+This feature is disabled by default, so you must enable it first before any kind of modifications are active in this world.
 
 If you enable the feature and some players are already standing on a matching block, these blocks get no modification. The player must move first, or you must explicit call `/hotblocks check <worldname>` to perform an one-time check for all players.
 
 ### /hotblocks disable _worldnamne_
-Disables the HotBlock feature for the given world. Currently running modifications are not cancelled, if you want to stop pending modifications, you must call `/hotblocks cancel <worldname>` subsequently.
+Disables the HotBlock feature for the given world. All currently running modifications are aborted. No new modifications are triggered. All internal score points for this world are deleted. If you only want to prevent the generation of new modifications, you should have a look at `/hotblocks pause <worldname>`
 
 ### /hotblocks check _worldname_
 Cycle through all players in the given world and check if they stand on a block a modification rule is matching to. In this case the corresponding modification is triggered. This test is executed when the command is entered and will not be repeated. It is usefull if you have just enabled the player's movement checks with `/hotblocks enable <worldname>` and want to take care that all players which do not move are not overseen.
