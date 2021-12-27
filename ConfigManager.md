@@ -11,13 +11,21 @@ For reload you can optionally give a CommandSender as initiator. After the reloa
 # Functions
 
 ### getRules
-    public Set<ConfigRule> getRules()
+    public List<ConfigRule> getRules()
 Gets a list of all rules as configured in the configuration file. Read-Only.
 
-## setConfig
-    public void setConfig (Plugin newPlugin, String newConfigPath)
-Sets a new path where to load the ruleset from. You must call "reload" afterwards for the ruleset to get loaded from the new location.
+### buildConfigSectionFromLocalConfigFile
+    public ConfigSection buildConfigSectionFromLocalConfigFile(Plugin plugin, String configPath)
+If your plugin wants to use it's own config, you have a simple method to create a ConfigSection from your plugin's config.yml. You must only specify your plugin and the name of the file ConfigurationSection ("e.g. "rules" like in the HotBlocks config.yml).
 
-## reload
-    public void reload() throws HotBlocksException
-Reloads the complete ruleset with all rules from configuration. The old ruleset is thrown away if successfull. This is the same as the `/hotblocks disable <worldname>` command.
+### replaceConfig
+    public void replaceConfig(ConfigSection newConfigSection, CommandSender initiator)
+Set a new Ruleset. The old Ruleset is thrown away. Existing Modification are still using the old rules, the new Ruleset affects only new Modifications. You should call this API-function only if you are requested to do so by receiving a _HotBlocksReloadRequestEvent_, and you have acknowleded this event. If the _initiator_ is set, a short chat-message is sent to him.
+
+### reload
+    public void reload(CommandSender initiator)
+Triggers a reload of the configuration. The initiator is optional and is only used to send him a success- or failure-message.
+
+### scheduleRedloadFoNextTick()
+    public void scheduleRedloadFoNextTick()
+Triggers a reload of the configuration on the next Minecraft-Tick. Only used on server-start.
