@@ -16,11 +16,17 @@ Check if the world is enabled by having an associated _HotWorld_ object.
 
 ### addHotWorld
     public HotWorld addHotWorld(World world, boolean startInPauseMode) throws HotBlocksException
-Enables a World for HotBlocks functionality by creating the associated _HotWorld_ object.
+Enable a World for HotBlocks functionality by creating the associated _HotWorld_ object.
 
-###	public void removeHotWorld(HotWorld hotWorld) {
-	public void removeHotWorld(HotWorld hotWorld) {
-	public boolean removeHotWorld(World world) {
+### removeHotWorld
+    public void removeHotWorld(HotWorld hotWorld)
+    public boolean removeHotWorld(World world)
+Disable the HotBlocks functionality for the given world. All Modifications are aborted, all scores are deleted and the associated _HotWorld_ objects gets invalid.
+
+### checkBlock
+    public boolean checkBlock(Player player, World world, Coordinate blockCoordinate)
+Perform a manual check for the given block. The block is identified by its world and Coordinates. 
+
 
 
 
