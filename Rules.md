@@ -9,20 +9,20 @@ The Regex must start with "^". This is usefull if you have more instances of the
 
     worlds: ^game
 
-## Corner1, Corner2
+## corner1, corner2
 This is a filter where you defines a region the block must be in.
 
-    Corner1: <X>;<Y>;<Z>
-    Corner2: <X>;<Y>;<Z>
+    corner1: <X>;<Y>;<Z>
+    corner2: <X>;<Y>;<Z>
 
 The values for X, Y, and Z must be integer and defines a blocklocation. The region is always a rectangle and the corner itself are included.
 
 Important: The rule checks if the blocks (!) are inside the region, the position of the player does not matter.
 
-## Permission
+## permission
 This is a filter where you can define that only player having a given permission can trigger a modificaton.
 
-    Permission: <Name of permission, e.g. "demo.test">
+    permission: <Name of permission, e.g. "demo.test">
 
 Sometimes you want not all players to trigger modifications. If a player is dead and was ported back to the game as spectator, he should not interact with the blocks. For this you give all active (living) players the permission and remove it on death.
 
@@ -40,31 +40,31 @@ The material the block should transformed to.
 
 If the target material is obmitted, the block is transformed to "AIR" which means the blocks gets removed. 
 
-## Lifetime
+## lifetime
 The wait-time between the player steps on the block and the block gets modified.
 
-    Lifetime: <Number of Ticks as Integer>
+    lifetime: <Number of Ticks as Integer>
 
 The wait-time (or remaining Lifetime) of the block is given in _Ticks_. A tick is a base unit in minecraft and represents 1/20 of a second. If this value is obmitted, the default Lifetime is taken, which is 20 Ticks (1 Second). Minimum Lifetime is "1".
 
-## Sound
+## sound
 The sound which should be played when the block gets modified.
 
-    Sound: <SoundName>
+    sound: <SoundName>
 
 A list of possible sounds can be found in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html). The sound is played when the blocks gets modified, not when the player steps on the block.
 
 ## Volume
 The Volume of the sound.
 
-    Volume: <numeric value of type "float">
+    volume: <numeric value of type "float">
 
 The default is "1.0"
 
-## Pitch
+## pitch
 The Pitch of the sound.
 
-    Pitch: <numeric value of type "float">
+    pitch: <numeric value of type "float">
 
 The default is "0.0".
 
@@ -76,3 +76,8 @@ Define if after a modification the target block should instantty checked again f
 Sometimes you want a chain of modification, e.g. blue concrete => yellow concrete => red concrete => AIR.
 
 For this you had to define three rules, one for each color. Then you must set the "continueModify" Flag to true, so that after the blue concrete has turned into yellow concrete then the yellow concrete rule gets triggered automatically (without another player stepping on the yellow concrete) to turn it into red concrete and so on.
+
+## points
+The player is awarded with points if he triggers a Modification. Must be an Integer. The default value is "0", whch means the player gets no points for this modification. You can query the points with `/hotblocks print` or link them to the scoreboard with `/hotblocks setobjective`.
+
+
