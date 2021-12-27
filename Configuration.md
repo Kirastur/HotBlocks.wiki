@@ -13,6 +13,10 @@ Actions can be:
 * A sound whick should be played (SoundName, Volume and Pitch)
 * A flag, if the targed material should tested instantly for another modification
 
+Other config options are:
+* The number of points the player gets awarded with if he triggers a Modification
+* A custom string for your own plugings using the HotBlocks API
+
 ## Ruleset
 There can be more than one rule defined. Every time a check is performed (e.g. the player steps on the block), the block is tested against all rules. Rules must not overlap, this means for a given block only one rule can match.
 
