@@ -16,6 +16,9 @@ Cycle through all players in the given world and check if they stand on a block 
 ### /hotblocks cancel _worldname_
 This command aborts all current modifications. The `/hotblocks pause <worldname>` does only prevent the generation of new modifications, but does not stops the currently running modifications. To stop them also, you must run this command afterwards.
 
+### /hotblocks pause _worldname_
+Activate the pause-mode for the given world. In pause the player-movements and API-Calls for checks are ignored, but currently active modifications will continue execution. All scores will be preserved. (Hint: To perform a check or trigger a modification while you are in pause mode, you can use the function `checkPlayer` resp. `triggerBlock` within the **_HotWorld_** object, because the object ignores the pause).
+
 ### /hotblocks list
 List all worlds the HotBlocks feature is enabled.
 
