@@ -6,6 +6,7 @@
 * [[Configuration]]
 * [[Rules]]
 * [[Ruleset]]
+* [[Business Logic]]
 * [[API]]
 > * [[ConfigManager]]
 > * [[WorldManager]]
