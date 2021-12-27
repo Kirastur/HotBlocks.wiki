@@ -22,7 +22,17 @@ There can be more than one rule defined. Every time a check is performed (e.g. t
 
 A ruleset is the complete list of rules. There can be only one ruleset active. Per default, the ruleset is loaded from the HotBlocks plugin configuration file, but with API-commands you can point them to another place.
 
-## HotBlocks Plugin configration file
-Except from the default Ruleset there are no other configuration parameters avail.
+## Startup
+There are some parameters which control the execution of the HotBlocks plugin itself. They are only evaluated once at startup.
 
+### passiveMode
+Default: _false_
 
+In passive mode the plugin engine is not initialized, only the Java objects are avail.
+You had to instanciate your own orchestratator and regsiter it as API.
+Use this option only if you customize the Java objects itself.
+
+### debug
+Default: _false_
+
+Set the debug mode. If enabled, additional messages are printout to the server console. Don't use this feature on a productive server.
