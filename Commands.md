@@ -19,8 +19,20 @@ This command aborts all current modifications. The `/hotblocks pause <worldname>
 ### /hotblocks pause _worldname_
 Activate the pause-mode for the given world. In pause the player-movements and API-Calls for checks are ignored, but currently active modifications will continue execution. All scores will be preserved. (Hint: To perform a check or trigger a modification while you are in pause mode, you can use the function `checkPlayer` resp. `triggerBlock` within the **_HotWorld_** object, because the object ignores the pause).
 
+### /hotblocks resume _worldname_
+Leaves the pause mode and continue monitoring the player's movement.
+
+### /hotblocks print _worldname_
+In the config you can define the amount of "points" the player gets if he triggers a modification (the default is zero points, so you must enable this feature first by setting the _points_ parameter in the rule-config). The counter gets removed if the the world gets disabled, but remains on pause. With "print" cou can printout a list of all players which have earned points, together with their current score.
+
+### /hotblocks setobjective _worldname_ _objective_
+If you have configured the rules so that the players get points, you can link the points to the Minecraft scoreboad. The target objective must already esists.
+
 ### /hotblocks list
 List all worlds the HotBlocks feature is enabled.
 
 ### /hotblocks reload
 Reload all rules from config. Currently running modifications are not affected.
+
+### /hotblock help
+Print a list of all available actions.
