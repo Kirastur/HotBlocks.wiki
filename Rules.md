@@ -54,7 +54,7 @@ The sound which should be played when the block gets modified.
 
 A list of possible sounds can be found in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html). The sound is played when the blocks gets modified, not when the player steps on the block.
 
-## Volume
+## volume
 The Volume of the sound.
 
     volume: <numeric value of type "float">
@@ -79,5 +79,8 @@ For this you had to define three rules, one for each color. Then you must set th
 
 ## points
 The player is awarded with points if he triggers a Modification. Must be an Integer. The default value is "0", whch means the player gets no points for this modification. You can query the points with `/hotblocks print` or link them to the scoreboard with `/hotblocks setobjective`.
+
+## custom
+A string usable for custom rule extensions. Pleas see the API for more information.
 
 
