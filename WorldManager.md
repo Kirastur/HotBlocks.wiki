@@ -16,32 +16,21 @@ Check if the world is enabled by having an associated _HotWorld_ object.
 
 ### addHotWorld
     public HotWorld addHotWorld(World world, boolean startInPauseMode) throws HotBlocksException
-Enable a World for HotBlocks functionality by creating the associated _HotWorld_ object.
+Enable a World for HotBlocks functionality by creating the associated _HotWorld_ object. The return value is the new created HotWorld object. All HotWorlds are managed by in internal list in the WorldManager, so you can get this HotWorld object again by calling the _findHotWorld_ API-function. An exception is thrown if is there is already an existing HotWorld for the given world (you can have only one HotWorld object per world).
 
 ### removeHotWorld
     public void removeHotWorld(HotWorld hotWorld)
     public boolean removeHotWorld(World world)
-Disable the HotBlocks functionality for the given world. All Modifications are aborted, all scores are deleted and the associated _HotWorld_ objects gets invalid.
+Disable the HotBlocks functionality for the given world. All Modifications are aborted, all scores are deleted and the associated _HotWorld_ objects gets invalid. The 2nd variant returns _true_ if a HotWorld was found and removed from the given world, and _false_ if the given world was not enabled for HotBlocks.
 
 ### checkBlock
     public boolean checkBlock(Player player, World world, Coordinate blockCoordinate)
-Perform a manual check for the given block. The block is identified by its world and Coordinates. 
+Perform a manual check for the given block. The block is identified by its world and [[Coordinate]]. The check is aborted if the world is in pause-mode. If you want to ignore the pause, you should call the equivalent function in the HotWorld object. The function returns _true_ if a modification was tiggered, otherwise false.
 
+### checkPlayer(Player player, Location location)
+    public int checkPlayer(Player player, Location location)
+Perform a manual check for the given player. This means all blocks are checked where the player is standing on. The check is aborted if the world is in pause-mode. The return value is the number of modifications created by this check.
 
-
-
-
-
-
-
-## isActiveWorld
-    public boolean isActiveWorld(World world)
-Check is a world is active (see avove).
-
-## addWorld
-    public void addWorld(World world)
-Add the given world to the list of active worlds. This is the same as the `/hotblocks enable <worldname>` command.
-
-## removeWorld
-    public void removeWorld(World world)
-Remove the given world from the list of active worlds. This is the same as the `/hotblocks disable <worldname>` command.
+### checkWorld
+    public int checkWorld(World world)
+Perform a manual check for all players in the world. The check is aborted if the world is in pause-mode. If you enable HotBlcks on a world or resume from pause, only by movements the blocks are triggered. But if the player is already standing on a hot block, no action is taken. So you can use this function here to check alls blocks a player is currently standing on. The check is aborted if the world is in pause-mode. The return value is the number of modifications created by this check.
