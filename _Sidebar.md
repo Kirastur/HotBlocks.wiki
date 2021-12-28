@@ -22,5 +22,6 @@
 * [[Events]]
 > * [[HotBlocksCheckBlockEvent]]
 > * [[HotBlocksTriggerBlockEvent]]
+> * [[HotBlocksModifyBlockEvent]]
 * [[Java Example]]
 * [[Final Remarks]]
