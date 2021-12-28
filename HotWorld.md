@@ -50,7 +50,7 @@ Get the Minecraft World object the HotWorld is associated with.
 # Semi-Public functions
 This functions are public available, but are only usefull if you want to build a custom check handling by fetching the _HotBlocksCheckBlockEvent_ or _HotBlocksTriggerBlockEvent_.
 
-### HotWorld (creator)
+### HotWorld (constructor)
     public HotWorld(World world, boolean pause)
 Creates a new HotWorld object. You can optionally set the word in pause-mode on start. A HotWorld object is not usable until it was registered to the WorldManager. The only way to register this object is to call WorldManager's _addWorld_, and handle the _HotBlocksActivateWorldEvent_.
 
