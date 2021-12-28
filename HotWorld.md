@@ -10,7 +10,7 @@ Get the current pause state of the world. In pause, player movements don't trigg
     public void setPause(boolean pause)
 Set the pause mode.
 
-### getScoredPlayers()
+### getScoredPlayers
     public List<UUID> getScoredPlayers()
 If you define a _point_ property in the [[Rules]] configuration, the player is awarded with points if he triggers a modification. The points are counted 
 internally. With this function you can get a list of players wich have received points in the current world. You can get the Name of the player by calling `Bukkit.findOfflinePlayer(UUID).getName()`.
@@ -29,8 +29,15 @@ You can link the internal score to a Minecraft Scoreboard objective. This means,
 
 ### triggerBlock
     public boolean triggerBlock(Player player, Coordinate blockCoordinate, ConfigRule rule)
-With this function you can start a modification. There is no check done before, the player is only used to grant the points to him. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_.
+With this function you can start a modification. There is no check done before, the player is only used to grant the points to him. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_. Pause-Mode is ignored.
 
+### checkBlock
+    public boolean checkBlock(Player player, Coordinate blockCoordinate)
+With function you can perform check for a given block. The function cycles through all [[Rules]] and tries to find a matching rule for the player (player permission) and block (material, region etc.). If a matching rule is found, the Modification is triggered and true is returned, otherwise false. Pause-Mode is ignored.
+
+### checkPlayer
+   public int checkPlayer(Player player, Location targetLocation)
+With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored.
 
 	public World getWorld() {
 	public EventHelper getEventHelper() {
@@ -38,9 +45,6 @@ With this function you can start a modification. There is no check done before, 
 	public ConfigRule findRule(Player player, Coordinate blockCoordinate) {
 	public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule) {
 	public Modification generateModification(Player player, Coordinate blockCoordinate, ConfigRule rule) {
-	public boolean triggerBlock(Player player, Coordinate blockCoordinate, ConfigRule rule) {
-	public boolean checkBlock(Player player, Coordinate blockCoordinate) {
-	public int checkPlayer(Player player, Location targetLocation) {
 	public int checkWorld() {
 	protected void cancel() {
 
