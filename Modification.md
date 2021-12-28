@@ -41,3 +41,10 @@ Returns true if the Lifetime has reached _zero_.
 ### contains
     public boolean contains(World testWorld, Coordinate testCoordinate)
 Test if a given location is identical to the location set in this Modification. This is needed to test that no two Modifications cover the same block.
+
+# Protected function
+If you want to customize what happens if the Lifetime has reached zero, you must create your own Modification-Object based on out HotBlocks default Notification, and hook into the [[HotBlocksTriggerBlockEvent]]. 
+
+### performDefaultBlockModification
+    protected void performDefaultBlockModification()
+Perform the block change. The default action is to change the Block-Material to the "toMaterial" given by the rule, and play the given sound.
