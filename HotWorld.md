@@ -29,7 +29,7 @@ You can link the internal score to a Minecraft Scoreboard objective. This means,
 
 ### triggerBlock
     public boolean triggerBlock(Player player, Coordinate blockCoordinate, ConfigRule rule)
-With this function you can start a modification. There is no check done before, the player is only used to grant the points to him. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_. Pause-Mode is ignored.
+With this function you can start a modification. There is no check done before, the player is only used to grant the points to him, and can be _null_. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_. Pause-Mode is ignored.
 
 ### checkBlock
     public boolean checkBlock(Player player, Coordinate blockCoordinate)
@@ -50,16 +50,18 @@ Get the Minecraft World object the HotWorld is associated with.
 # Semi-Public functions
 This functions are public available, but are only usefull if you want to build a custom check handling by fetching the _HotBlocksCheckBlockEvent_ or _HotBlocksTriggerBlockEvent_.
 
+### findRule
     public ConfigRule findRule(Player player, Coordinate blockCoordinate)
 Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule recieved here can be used to call the _triggerBlock_ funtion to start a Modification with the this rule.
 
+### findDefaultRule
     public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate)
 The check for a matching rule (_findRule_) is done by sending a _HotBlocksCheckBlockEvent_. Any custom plugin can respond and present his own ConfigRule. If no custom Rule was received, HotBlocks uses the HotWord specific Default Rulefinder. If not overwritten by a custom HotWorld, the findDefaultRule cycles through all rules given by the [[ConfigManager]], and checks each of them for player and block match (permission, material , region etc.). The first one found is returned, and an error is printed to console if more than one rule would match (what is not allowed).
 
+### generateModification
+    public Modification generateModification(Player player, Coordinate blockCoordinate, ConfigRule rule)
+Generate a Modification object, which can be later used in the API-function _addModification_ to start a Modification. The generation is done by sending a _HotBlockTriggerBlockEvent_. (The  _triggerBlock_ is just a combination of _generateModification_ and _addModification_ and point awarding.)
 
     public EventHelper getEventHelper() {
-	public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate) {
-	public ConfigRule findRule(Player player, Coordinate blockCoordinate) {
 	public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule) {
-	public Modification generateModification(Player player, Coordinate blockCoordinate, ConfigRule rule) {
 
