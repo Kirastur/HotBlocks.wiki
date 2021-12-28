@@ -37,14 +37,23 @@ With function you can perform check for a given block. The function cycles throu
 
 ### checkPlayer
    public int checkPlayer(Player player, Location targetLocation)
-With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored.
+With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored. The return value is the number of triggered modifications.
 
-	public World getWorld() {
+### checkWorld()
+    public int checkWorld()
+With this function you can perform a check for all players in the world. Pause-Mode is ignored. The return value is the number of triggered modifications.
+
+### getWorld
+    public World getWorld()
+Get the Minecraft World object the HotWorld is associated with.
+
+
+# Semi-Public functions
+This functions are public available, but are 
+
 	public EventHelper getEventHelper() {
 	public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate) {
 	public ConfigRule findRule(Player player, Coordinate blockCoordinate) {
 	public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule) {
 	public Modification generateModification(Player player, Coordinate blockCoordinate, ConfigRule rule) {
-	public int checkWorld() {
-	protected void cancel() {
 
