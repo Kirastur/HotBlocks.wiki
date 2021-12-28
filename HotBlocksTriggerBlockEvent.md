@@ -10,5 +10,46 @@ This Event is sent to create the create the needed Modification. If the Event do
 Except you have done some obscure customization in your custom HotWorld-object, you can rely that a Modification is started when the Event was not cancelled.
 
 # Functions
+### getPlayer
+    public Player getPlayer()
+Get the player who steped on the block.
 
+### getWorld
+    public World getWorld()
+Get the world the target block is in.
 
+### getBlockCoordinate
+    public Coordinate getBlockCoordinate()
+Get the coordinates of the target block. We also use the [[Coordinate]] notation here for defining the Block location.
+
+### getBlockLocation
+    public Location getBlockLocation()
+A simple supporter function. Takes the world and the coordinates and builds a Minecraft Location-object from it.
+
+### getRule
+    public ConfigRule getRule()
+Get the rule which should be applied.
+
+### getHotWorld
+    public HotWorld getHotWorld()
+Get the [[HotWorld]]-object this Modification belongs to.
+
+### hasModification
+    public boolean hasModification()
+Check if a previous event handler has already set a Modification.
+
+### getModification
+    public Modification getModification()
+Get the Modification set by a previous event handler.
+
+### setModification
+    public void setModification(Modification newModification)
+Set the Modification. This is the central function for you to hook into the Trigger flow.
+
+### isCancelled
+    public boolean isCancelled()
+Check if the Event is already cancelled by a previous event handler.
+
+### setCancelled
+    public void setCancelled(boolean newCancelState)
+Cancel the current event. No further trigger will be done and the block remains unchanged.
