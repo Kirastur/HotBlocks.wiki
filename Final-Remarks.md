@@ -18,7 +18,7 @@ For support please contact us at discord https://discord.gg/MBJjqUHQHR
 ## Homepage
 https://www.spigotmc.org/resources/hotblocks-mechanic.93691
 
-##What next?
+## What next?
 For the next versions of HotBlocks we are planning the following features:
 * Multiple Materials in the Rule "materialFrom" check
 * Tags for modified Blocks (setTag and checkTag)
