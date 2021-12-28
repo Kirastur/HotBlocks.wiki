@@ -23,5 +23,6 @@
 > * [[HotBlocksCheckBlockEvent]]
 > * [[HotBlocksTriggerBlockEvent]]
 > * [[HotBlocksModifyBlockEvent]]
+> * [[HotBlocksActivateWorldEvent]]
 * [[Java Example]]
 * [[Final Remarks]]
