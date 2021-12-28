@@ -26,4 +26,5 @@
 > * [[HotBlocksActivateWorldEvent]]
 > * [[HotBlocksReloadRequestEvent]]
 * [[Simple API Example]]
+* [[Advanced Java Examples]]
 * [[Final Remarks]]
