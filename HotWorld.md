@@ -47,11 +47,17 @@ With this function you can perform a check for all players in the world. Pause-M
     public World getWorld()
 Get the Minecraft World object the HotWorld is associated with.
 
-
 # Semi-Public functions
-This functions are public available, but are 
+This functions are public available, but are only usefull if you want to build a custom check handling by fetching the _HotBlocksCheckBlockEvent_ or _HotBlocksTriggerBlockEvent_.
 
-	public EventHelper getEventHelper() {
+    public ConfigRule findRule(Player player, Coordinate blockCoordinate)
+Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule recieved here can be used to call the _triggerBlock_ funtion to start a Modification with the this rule.
+
+    public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate)
+The check for a matching rule (_findRule_) is done by sending a _HotBlocksCheckBlockEvent_. Any custom plugin can respond and present his own ConfigRule. If no custom Rule was received, HotBlocks uses the HotWord specific Default Rulefinder. If not overwritten by a custom HotWorld, the findDefaultRule cycles through all rules given by the [[ConfigManager]], and checks each of them for player and block match (permission, material , region etc.). The first one found is returned, and an error is printed to console if more than one rule would match (what is not allowed).
+
+
+    public EventHelper getEventHelper() {
 	public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate) {
 	public ConfigRule findRule(Player player, Coordinate blockCoordinate) {
 	public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule) {
