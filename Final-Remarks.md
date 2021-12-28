@@ -17,3 +17,13 @@ For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
 https://www.spigotmc.org/resources/hotblocks-mechanic.93691
+
+##What next?
+For the next versions of HotBlocks we are planning the following features:
+* Multiple Materials in the Rule "materialFrom" check
+* Tags for modified Blocks (setTag and checkTag)
+* Placeholder-Integration
+* Call an external application if a Modification was finished (e.g. LibSequence, BetonQuest) or execute a Minecraft command
+* API Event if the state of a HotWorld changes (e.g. Pause), so you can build a better integration in an economy plugin
+
+
