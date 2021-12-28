@@ -16,5 +16,6 @@
 > * [[Events]]
 * [[Objects]]
 > * [[Coordinate]]
+> * [[HotWorld]]
 * [[Java Example]]
 * [[Final Remarks]]
