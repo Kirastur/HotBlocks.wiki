@@ -1,5 +1,5 @@
 # Overview
-With the World Manager you can enable and disable HotBlocks for a given world. From a technical point of view, an active World is represted by a _HotWorld_ object. Most of the World-Properties are controlled by this object. Please see the object description for more information about manipulating an individual world.
+With the World Manager you can enable and disable HotBlocks for a given world. From a technical point of view, an active World is represted by a [[HotWorld]] object. Most of the World-Properties are controlled by this object. Please see the object description for more information about manipulating an individual world.
 
 # Functions
 ### getHotWorld
@@ -8,7 +8,7 @@ Get a list of active Worlds. Active Worlds are worlds where the HotBlocks plugin
 
 ### findHotWorld(World world)
     public HotWorld findHotWorld(World world)
-Find the _HotWorld_ object for a given world. If the world is not enabled (which means a HotWorld object does not exists for this world), _null_ is returned.
+Find the [[HotWorld]] object for a given world. If the world is not enabled (which means a HotWorld object does not exists for this world), _null_ is returned.
 
 ### hasHotWorld(World world)
     public boolean hasHotWorld(World world)
