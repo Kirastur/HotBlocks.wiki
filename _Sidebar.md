@@ -15,5 +15,6 @@
 > * [[ModificationManager 2]]
 > * [[Exceptions]]
 > * [[Events]]
+* [[Objects]]
 * [[Java Example]]
 * [[Final Remarks]]
