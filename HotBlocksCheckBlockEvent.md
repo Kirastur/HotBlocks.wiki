@@ -32,11 +32,11 @@ Check if a previous event handler has already set a Rule.
 
 ### getRule
     public ConfigRule getRule()
-Get the rule set by a previous event handler.
+Get the Rule set by a previous event handler.
 
 ### setRule
     public void setRule(ConfigRule newRule)
-Set the rule. This is the central function for you to hook into the check flow.
+Set the Rule. This is the central function for you to hook into the check flow.
 
 ### isCancelled()
     public boolean isCancelled()
