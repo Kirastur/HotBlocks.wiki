@@ -18,7 +18,7 @@ Get the world the target block is in.
     public Coordinate getBlockCoordinate()
 Get the coordinates of the target block. We also use the [[Coordinate]] notation here for defining the Block location.
 
-### public Location getBlockLocation
+### getBlockLocation
     public Location getBlockLocation()
 A simple supporter function. Takes the _world_ and the _coordinates_ and builds a Minecraft Location-object from it.
 
