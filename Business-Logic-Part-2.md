@@ -16,3 +16,14 @@ The typical flow of an Invocation => Condition => Action is as follows:
 1. (you cannot change parameters in the Event, you can only cancel the event to stop the Modification).
 1. The Block is modified according to the definitions in the rule.
 1. if _continueModify_ is set, a _checkBlock_ is called for the new block.
+
+# HotWorld creation
+The flow to enable a World as HotWorld is as follows:
+1. The admin calls `/hotblocks enable <worldname>`.
+1. The API-Function _addHotWorld_ is called.
+1. The addHotWorld function sends a _HotBlocksActivateWorldEvent_ to generate the HotWorld-Object.
+1. If no custom HotWorld event was created during the event, a default HotWorldCreator is called.
+1. The default HotWorldCreator instanciates a new HotWorld object with `new HotWorld(world, startInPauseMode)`.
+1. The addHotWorld function hands over to the HotWorld-object the other objects HotWorld needs to communicate with the other HotBlocks subsystems.
+1. The addHotWorld now registers the HotWorld object to the WorldManager. 
+
