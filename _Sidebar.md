@@ -21,5 +21,6 @@
 > * [[ConfigRule]]
 * [[Events]]
 > * [[HotBlocksCheckBlockEvent]]
+> * [[HotBlocksTriggerBlockEvent]]
 * [[Java Example]]
 * [[Final Remarks]]
