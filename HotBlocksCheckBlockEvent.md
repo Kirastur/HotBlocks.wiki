@@ -28,7 +28,7 @@ Get the [[HotWorld]]-object this Check belongs to.
 
 ### hasRule
     public boolean hasRule()
-Check if a previous event handler has already set a rule.
+Check if a previous event handler has already set a Rule.
 
 ### getRule
     public ConfigRule getRule()
