@@ -34,6 +34,6 @@ To watch the demo, do the following:
 1. Jump on top of this block. As a result the blue block must change its color to red.
 1. After one second the red block gets removed. You see a firework at this place.
 
-**Note:** Since we use the default firework settings, the fireweok is very small, it looks more like a bit smoke than a real firework.
+**Note:** Since we use the default firework settings, the firework is very small, it looks more like a bit smoke than a real firework.
 ### SourceCode
 The Code is available on Github: [https://github.com/Kirastur/FireworkDemoForHotBlocks](https://github.com/Kirastur/FireworkDemoForHotBlocks)
