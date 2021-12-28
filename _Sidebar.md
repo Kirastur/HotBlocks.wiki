@@ -18,5 +18,6 @@
 > * [[Coordinate]]
 > * [[HotWorld]]
 > * [[Modification]]
+> * [[ConfigRule]]
 * [[Java Example]]
 * [[Final Remarks]]
