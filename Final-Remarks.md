@@ -21,6 +21,7 @@ https://www.spigotmc.org/resources/hotblocks-mechanic.93691
 ## What next?
 For the next versions of HotBlocks we are planning the following features:
 * Multiple Materials in the Rule "materialFrom" check
+* Add an additional optional Material check just before the modification is performed, so we can catch situations where the player modifies the block between triggering and performing the Modification.
 * Tags for modified Blocks (setTag and checkTag)
 * Add particle effects
 * Placeholder-Integration
