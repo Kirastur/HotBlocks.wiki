@@ -19,5 +19,6 @@
 > * [[HotWorld]]
 > * [[Modification]]
 > * [[ConfigRule]]
+* [[Events]]
 * [[Java Example]]
 * [[Final Remarks]]
