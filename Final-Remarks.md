@@ -22,6 +22,7 @@ https://www.spigotmc.org/resources/hotblocks-mechanic.93691
 For the next versions of HotBlocks we are planning the following features:
 * Multiple Materials in the Rule "materialFrom" check
 * Tags for modified Blocks (setTag and checkTag)
+* Add particle effects
 * Placeholder-Integration
 * Call an external application if a Modification was finished (e.g. LibSequence, BetonQuest) or execute a Minecraft command
 * API Event if the state of a HotWorld changes (e.g. Pause), so you can build a better integration in an economy plugin
