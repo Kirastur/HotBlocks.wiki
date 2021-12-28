@@ -20,12 +20,12 @@ If you want to build a minigame on top of this I suggest to look at [BetonQuest]
         ConcreteBlue:
             fromMaterial: BLUE_CONCRETE
             toMaterial: RED_CONCRETE
-            Lifetime: 1
+            lifetime: 1
             continueModify: true
             
         ConcreteRed:
             fromMaterial: RED_CONCRETE
-            Lifetime: 40
+            lifetime: 40
             Sound: BLOCK_STONE_BREAK
 
 ## Your first step
