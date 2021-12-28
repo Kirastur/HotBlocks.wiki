@@ -15,6 +15,6 @@
 > * [[Exceptions]]
 > * [[Events]]
 * [[Objects]]
-> * [[Coordinates]]
+> * [[Coordinate]]
 * [[Java Example]]
 * [[Final Remarks]]
