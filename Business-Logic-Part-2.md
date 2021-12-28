@@ -9,3 +9,10 @@ The typical flow of an Invocation => Condition => Action is as follows:
 1. If no custom rule was set during the event, a default Rulefinder is executed.
 1. The default Rulefinder cycles through all Rules of the Configuration (the Ruleset inside of the ConfigSection), and tries to find a matching rule accoring to Material, Region, Player permission etc.
 1. After the rule was found, a _HotBlocksTriggerBlockEvent_ is send to get the Modification-object.
+1. If no custom Modiciation object was set during the event, a default Modificationcreator is executed.
+1. The default Modificationcreator creates the Modification object by simply calling `new Modification(this, blockCoordinate, rule)`
+1. The Scheduler counts down the remaining lifetime of the Modification on every Minecraft Tick.
+1. If the Modification has reached EndOfLife (EOL), a _HotBlocksModifyBlockEvent_ is sent.
+1. (you cannot change parameters in the Event, you can only cancel the event to stop the Modification)
+1. The Block is modified according to the definitions in the rule.
+1. if _continueModify_ is set, a checkBlock is called for the new block.
