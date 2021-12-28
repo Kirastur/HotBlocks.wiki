@@ -1,0 +1,1 @@
+The API are mostly used to create, find and remove objects. Most of the Business Logic is done by objects.
