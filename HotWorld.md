@@ -19,10 +19,19 @@ internally. With this function you can get a list of players wich have received 
     public int getPlayerScore(UUID playerUUID)
 Get the current player score in this world. If the player was not found or has not achieved any points, zero is returned.
 
+### getObjective
+    public Objective getObjective()
+You can link the internal score to a Minecraft Scoreboard objective. With this function you can query the current link.
+
+### setObjective
+    public void setObjective(Objective objective) {
+You can link the internal score to a Minecraft Scoreboard objective. This means, every time the player collects internal points by triggering a modification, the same amount of points is added to the objective. The objective is not resetted nor the points are removed if the player leaves the HotWorld or the HotWorld gets removed. This handling is in your responsibility. HotBlocks simply add points.
+
+### triggerBlock
+    public boolean triggerBlock(Player player, Coordinate blockCoordinate, ConfigRule rule)
+With this function you can start a modification. There is no check done before, the player is only used to grant the points to him. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_.
 
 
-	public Objective getObjective() {
-	public void setObjective(Objective objective) {
 	public World getWorld() {
 	public EventHelper getEventHelper() {
 	public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate) {
