@@ -1,5 +1,5 @@
 # Overview
-This event is send when a worlds wants to get enabled for HotBlocks, and now we must create the apropriate [[HotWorld]] object.
+This event is send when a worlds wants to get enabled for HotBlocks (e.g. by `/hotblocks enable worldname`), and now we must create the apropriate [[HotWorld]] object.
 
 You can listen for the Event and perform the following actions:
 * Cancel the event so that the world will not be enabled for HotBlock
