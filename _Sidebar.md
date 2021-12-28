@@ -13,7 +13,6 @@
 > * [[WorldManager]]
 > * [[ModificationManager]]
 > * [[Exceptions]]
-> * [[Events]]
 * [[Objects]]
 > * [[Coordinate]]
 > * [[HotWorld]]
