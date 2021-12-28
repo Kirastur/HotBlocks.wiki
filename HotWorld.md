@@ -39,7 +39,7 @@ With function you can perform check for a given block. The function cycles throu
    public int checkPlayer(Player player, Location targetLocation)
 With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored. The return value is the number of triggered modifications.
 
-### checkWorld()
+### checkWorld
     public int checkWorld()
 With this function you can perform a check for all players in the world. Pause-Mode is ignored. The return value is the number of triggered modifications.
 
@@ -56,12 +56,20 @@ Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The Confi
 
 ### findDefaultRule
     public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate)
-The check for a matching rule (_findRule_) is done by sending a _HotBlocksCheckBlockEvent_. Any custom plugin can respond and present his own ConfigRule. If no custom Rule was received, HotBlocks uses the HotWord specific Default Rulefinder. If not overwritten by a custom HotWorld, the findDefaultRule cycles through all rules given by the [[ConfigManager]], and checks each of them for player and block match (permission, material , region etc.). The first one found is returned, and an error is printed to console if more than one rule would match (what is not allowed).
+The check for a matching rule (_findRule_) is done by sending a _HotBlocksCheckBlockEvent_. Any custom plugin can respond and present his own _ConfigRule_. If no custom Rule was received, HotBlocks uses the HotWord specific Default Rulefinder. If not overwritten by a custom HotWorld, the findDefaultRule cycles through all rules given by the [[ConfigManager]], and checks each of them for player and block match (permission, material , region etc.). The first one found is returned, and an error is printed to console if more than one rule would match (what is not allowed).
 
 ### generateModification
     public Modification generateModification(Player player, Coordinate blockCoordinate, ConfigRule rule)
 Generate a Modification object, which can be later used in the API-function _addModification_ to start a Modification. The generation is done by sending a _HotBlockTriggerBlockEvent_. (The  _triggerBlock_ is just a combination of _generateModification_ and _addModification_ and point awarding.)
 
-    public EventHelper getEventHelper() {
-	public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule) {
+### generateDefaultModification
+    public Modification generateDefaultModification(Coordinate blockCoordinate, ConfigRule rule)
+The trigger to generate a Modification is done by sending a _HotBlocksTriggerBlockEvent_. Any custom plugin can respond and present his own _Modification_. If no custom Modification was received, HotBlocks uses the HotWorld specific Default Modificationcreator. If not overwritten by a custom HotWorld, the generateDefaultModification simply calls a `new Modification (this, blockCoordinate, rule)` to use the normal Modification object. 
+
+### EventHelper
+    public EventHelper getEventHelper()
+With the event helper you can send the needed events if you implement a custom Rulefinder or Modificationcreator.
+
+# Protected functions
+These functions are only useful if you create your own HotWorld object. You can fetch the _HotWorldActivateWorldEvent_ to let HotBlocks use a custom HotWorld object instead of the default one. Please see the SourceCode for more information.
 
