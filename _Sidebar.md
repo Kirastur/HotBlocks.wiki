@@ -20,5 +20,6 @@
 > * [[Modification]]
 > * [[ConfigRule]]
 * [[Events]]
+> * [[HotBlocksCheckBlockEvent]]
 * [[Java Example]]
 * [[Final Remarks]]
