@@ -26,7 +26,7 @@ If you want to build a minigame on top of this I suggest to look at [BetonQuest]
         ConcreteRed:
             fromMaterial: RED_CONCRETE
             lifetime: 40
-            Sound: BLOCK_STONE_BREAK
+            sound: BLOCK_STONE_BREAK
 
 ## Your first step
 1. We assume the worldname you are using is "world" (which is the default name for new servers)
