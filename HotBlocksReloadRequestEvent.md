@@ -12,4 +12,4 @@ Check if a previous event handler has already acknowleged the reload. HotBlocks 
 
 ### acknowledge
     public void acknowledge()
-Inform HotBlocks that you will deliver the [[Ruleset]]. If you acknowledge, you MUST call the _replaceConfig_ API-function. You do not need to do this inside the event, you are allowed to do it some ticks later (e.g. use an async task to download the config from a database).
+Inform HotBlocks that you will deliver the [[Ruleset]]. If you acknowledge, you MUST call the _replaceConfig_ API-function (except you have a loading or parsing  error). You do not need to do this inside the event, you are allowed to do it some ticks later (e.g. use an async task to download the config from a database).
