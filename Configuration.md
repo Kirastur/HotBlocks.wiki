@@ -6,10 +6,11 @@ Conditions can be:
 * Region (given by coordinates)
 * Player's permission
 * World
+* The Event which triggers the check
 
 Actions can be:
 * Target Material (the matherial the block should be transformed to)
-* The delay in Ticks (1/20 second) the modification should take playe after the player has moved over this block
+* The delay in Ticks (1/20 second) the modification should take place after the player has moved over this block
 * A sound whick should be played (SoundName, Volume and Pitch)
 * A flag, if the targed material should tested instantly for another modification
 
