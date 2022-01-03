@@ -26,6 +26,10 @@ A simple supporter function. Takes the _world_ and the _coordinates_ and builds 
     public HotWorld getHotWorld()
 Get the [[HotWorld]]-object this Check belongs to.
 
+### getTriggerEvent
+    public TriggerEvent getTriggerEvent()
+The triggerEvent is the Event which has triggered the check (see listner in [[rules]]). If this object is null, it should match to any Event.
+
 ### hasRule
     public boolean hasRule()
 Check if a previous event handler has already set a Rule.
