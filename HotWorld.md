@@ -32,12 +32,12 @@ You can link the internal score to a Minecraft Scoreboard objective. This means,
 With this function you can start a modification. There is no check done before, the player is only used to grant the points to him, and can be _null_. The function can fail if there is already an existing modification for this block (a block can have only one modiciation at a time), or the _HotBlocksTriggerBlockEvent_ has cancelled the action. In these cases, _false_ is returned, otherwise _true_. Pause-Mode is ignored.
 
 ### checkBlock
-    public boolean checkBlock(Player player, Coordinate blockCoordinate)
-With function you can perform check for a given block. The function cycles through all [[Rules]] and tries to find a matching rule for the player (player permission) and block (material, region etc.). If a matching rule is found, the Modification is triggered and true is returned, otherwise false. Pause-Mode is ignored.
+    public boolean checkBlock(Player player, Coordinate blockCoordinate, TriggerEvent triggerEvent)
+With this function you can perform a check for a given block. The function cycles through all [[Rules]] and tries to find a matching rule for the player (player permission), block (material, region etc.) and the Event which triggers the check (see _listner_ in [[rules]]. If a matching rule is found, the Modification is triggered and true is returned, otherwise false. Pause-Mode is ignored. (You can set _triggerEvent_ to null to match to any event.)
 
 ### checkPlayer
-   public int checkPlayer(Player player, Location targetLocation)
-With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored. The return value is the number of triggered modifications.
+    public int checkPlayer(Player player, Location targetLocation, TriggerEvent triggerEvent)
+With this function you can perform a check for a given player. In the first step, all blocks are detected where the player is standing on (this can be more then one, because the player can stand on an edge or corner). Then for all of these blocks, a _checkBlock_ is called. Pause-Mode is ignored. The return value is the number of triggered modifications. 
 
 ### checkWorld
     public int checkWorld()
@@ -55,11 +55,11 @@ This functions are public available, but are only usefull if you want to build a
 Creates a new HotWorld object. You can optionally set the word in pause-mode on start. A HotWorld object is not usable until it was registered to the WorldManager. The only way to register this object is to call WorldManager's _addWorld_, and handle the _HotBlocksActivateWorldEvent_.
 
 ### findRule
-    public ConfigRule findRule(Player player, Coordinate blockCoordinate)
+    public ConfigRule findRule(Player player, Coordinate blockCoordinate, Triggerevent triggerEvent)
 Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule recieved here can be used to call the _triggerBlock_ funtion to start a Modification with the this rule.
 
 ### findDefaultRule
-    public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate)
+    public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate, TriggerEvent triggerEvent)
 The check for a matching rule (_findRule_) is done by sending a _HotBlocksCheckBlockEvent_. Any custom plugin can respond and present his own _ConfigRule_. If no custom Rule was received, HotBlocks uses the HotWord specific Default Rulefinder. If not overwritten by a custom HotWorld, the findDefaultRule cycles through all rules given by the [[ConfigManager]], and checks each of them for player and block match (permission, material , region etc.). The first one found is returned, and an error is printed to console if more than one rule would match (what is not allowed).
 
 ### generateModification
