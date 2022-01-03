@@ -55,7 +55,7 @@ This functions are public available, but are only usefull if you want to build a
 Creates a new HotWorld object. You can optionally set the word in pause-mode on start. A HotWorld object is not usable until it was registered to the WorldManager. The only way to register this object is to call WorldManager's _addWorld_, and handle the _HotBlocksActivateWorldEvent_.
 
 ### findRule
-    public ConfigRule findRule(Player player, Coordinate blockCoordinate, Triggerevent triggerEvent)
+    public ConfigRule findRule(Player player, Coordinate blockCoordinate, TriggerEvent triggerEvent)
 Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule recieved here can be used to call the _triggerBlock_ funtion to start a Modification with the this rule.
 
 ### findDefaultRule
