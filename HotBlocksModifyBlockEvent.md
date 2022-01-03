@@ -10,8 +10,13 @@ Hint: The execution itself is part of the Modification-Object. For a custom acti
     public Modification getModification()
 Get the Modification. All other information about the Event can be taken from the Modification-Object.
 
+### getBlockData()
+    public BlockData getBlockData()
+Get the designated BlockData for the _toMaterial_. You can change some material-specific settings here in the event, but you are not allowed to change the material itself.
+
+
 ### isCancelled
-    public boolean isCancelled() {
+    public boolean isCancelled()
 Check if the Event is already cancelled by a previous event handler.
 
 ### setCancelled
