@@ -10,4 +10,6 @@ The sourcecode and binary will be published after the documentation is finished,
 
 **Version 2.0 has a huge change in the API. This documentation does no longer fit to version 1.x**
 
+_The new Version 2.1 will be released on 2022-01-10_
+
 
