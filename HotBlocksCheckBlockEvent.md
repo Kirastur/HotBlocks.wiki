@@ -8,7 +8,7 @@ You can cancel event which means the internal default algorithm is not executed 
 # Functions
 ### getPlayer
     public Player getPlayer()
-Get the player who steped on the block. If this in null, there is no player, and the player-permission in the rule should not be checked.
+Get the player who steped on the block. If this in _null_, there is no player, and the player-permission in the rule should not be checked.
 
 ### getWorld
     public World getWorld()
@@ -28,7 +28,7 @@ Get the [[HotWorld]]-object this Check belongs to.
 
 ### getTriggerEvent
     public TriggerEvent getTriggerEvent()
-The triggerEvent is the Event which has triggered the check (see listner in [[rules]]). If this object is null, it should match to any Event.
+The triggerEvent is the Event which has triggered the check (see listner in [[rules]]). If this object is _null_, it should match to any Event.
 
 ### hasRule
     public boolean hasRule()
