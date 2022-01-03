@@ -48,3 +48,14 @@ If you want to customize what happens if the Lifetime has reached zero, you must
 ### performDefaultBlockModification
     protected void performDefaultBlockModification()
 Perform the block change. The default action is to change the Block-Material to the "toMaterial" given by the rule, and play the given sound.
+
+### getModificationHelper
+    protected ModificationHelper getModificationHelper()
+Get an object with additional functions (see below). 
+
+# Modification Helper
+The ModificationHelper is an utility-object which is set when the Object is added to the ModificationManager (_addModification_). It gives you access to additional functions normally hidden inside the HotBlocks engine.
+
+### sendModifyBlockEvent
+    public boolean sendModifyBlockEvent(BlockData blockData)
+Send a _HotBocksModifyBlockEvent_. You must create the BlockData for the _toMaterial_ before you can send this event, e.g. with _rule.getToMaterial().createBlockData()_
