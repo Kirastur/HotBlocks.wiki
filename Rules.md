@@ -29,9 +29,9 @@ Sometimes you want not all players to trigger modifications. If a player is dead
 ## fromMaterial
 The block must match the given material to get modified.
 
-    fromMaterial: <MaterialName>
+    fromMaterial: <Space-separated list of MaterialNames>
 
-A list of possible materials can be fond in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). This parameter is mandantory. You cannot use Regex or placeholders. If you want to modify two different materials, you must setup two rules for it.
+A list of possible materials can be fond in the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). This parameter is mandantory. You cannot use Regex or placeholders, but you can enter more than one Material here, simply separate them with spaces. 
 
 ## toMaterial
 The material the block should transformed to.
@@ -78,7 +78,27 @@ Sometimes you want a chain of modification, e.g. blue concrete => yellow concret
 For this you had to define three rules, one for each color. Then you must set the "continueModify" Flag to true, so that after the blue concrete has turned into yellow concrete then the yellow concrete rule gets triggered automatically (without another player stepping on the yellow concrete) to turn it into red concrete and so on.
 
 ## points
-The player is awarded with points if he triggers a Modification. Must be an Integer. The default value is "0", whch means the player gets no points for this modification. You can query the points with `/hotblocks print` or link them to the scoreboard with `/hotblocks setobjective`.
+The player is awarded with points if he triggers a Modification. 
+
+    points: <Integer>
+
+Must be an Integer. The default value is "0", whch means the player gets no points for this modification. You can query the points with `/hotblocks print` or link them to the scoreboard with `/hotblocks setobjective`.
+
+## listener <TriggerEvents>
+Here you can define to which Events the rule should listen to. 
+
+    listener: <Space-separated list of Events>
+
+If you enter more then one Event here, separate them with spaces. Possible Events are:
+
+* PlayerMoveEvent (The player steps on the block during a regular move)
+* PlayerTeleportEvent (The Player teleports to the block)
+* BlockPlaceEvent (The Player places the block somewhere in the world)
+* WorldCheck (An one-time check of all players in the world, initiated by `/hotblocks check world` or API function-call)
+* Cascade (The check was done after the a previous Modification, see _continueModify_)
+* Custom (Only used if you implement a custom _HotBlocksCheckBlockEvent_ EventHandler)
+
+_Default: PlayerMoveEvent PlayerTeleportEvent WorldCheck Cascade_
 
 ## custom
 A string usable for custom rule extensions. Pleas see the API for more information.
