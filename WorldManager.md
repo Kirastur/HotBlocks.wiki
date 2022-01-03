@@ -24,12 +24,24 @@ Enable a World for HotBlocks functionality by creating the associated _HotWorld_
 Disable the HotBlocks functionality for the given world. All Modifications are aborted, all scores are deleted and the associated _HotWorld_ objects gets invalid. The 2nd variant returns _true_ if a HotWorld was found and removed from the given world, and _false_ if the given world was not enabled for HotBlocks.
 
 ### checkBlock
-    public boolean checkBlock(Player player, World world, Coordinate blockCoordinate)
-Perform a manual check for the given block. The block is identified by its world and [[Coordinate]]. The check is aborted if the world is in pause-mode. If you want to ignore the pause, you should call the equivalent function in the HotWorld object. The function returns _true_ if a modification was tiggered, otherwise false.
+    public boolean checkBlock(Player player, World world, Coordinate blockCoordinate, TriggerEvent triggerEvent)
+Perform a manual check for the given block. The block is identified by its world and [[Coordinate]]. The _triggerEvent_ is the Event which triggers the check (see _listner_ in [[rules]]), you can set this to null to match to any event.
 
-### checkPlayer(Player player, Location location)
-    public int checkPlayer(Player player, Location location)
-Perform a manual check for the given player. This means all blocks are checked where the player is standing on. The check is aborted if the world is in pause-mode. The return value is the number of modifications created by this check.
+The check is aborted if the world is in pause-mode. If you want to ignore the pause, you should call the equivalent function in the HotWorld object. The function returns _true_ if a modification was tiggered, otherwise false.
+
+### checkBlockNext
+    public boolean checkBlockNext(Player player, World world, Coordinate blockCoordinate, TriggerEvent triggerEvent)
+The same as _checkBlock_, but the check is not performed immediately, but scheduled for the next Minecraft Tick.
+
+### checkPlayer
+    public int checkPlayer(Player player, Location location, TriggerEvent triggerEvent)
+Perform a manual check for the given player. This means all blocks are checked where the player is standing on. 
+
+**Important:** The location for the player is taken from "location", not from the Player-object itself. The Player-object is only needed to check the _permission_ of the rule and to award the points to him.
+
+The _triggerEvent_ is the Event which triggers the check (see _listner_ in [[rules]]), you can set this to null to match to any event.
+
+The check is aborted if the world is in pause-mode. The return value is the number of modifications created by this check.
 
 ### checkWorld
     public int checkWorld(World world)
