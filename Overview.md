@@ -2,7 +2,7 @@
 
 There are a lot of minigames out in the world, where a block gets modified instantly or after time when a player steps on them. For example a blue concrete block turns red direct after a player steps on, and vanish 4 seconds later. The goal for the players is to stay as long as possible on the remaining blocks until they fall down.
 
-This plugin delivers only the mechanic for this kind of games. The main features of this plugin are:
+This plugin delivers the mechanic for this kind of games. The main features of this plugin are:
 
 * Limit the modification e.g. to a material, a region, or to players having a specific permission etc.
 * Multiple transitions (e.g. blue concrete => yellow concrete => red concrete => air) with different timers
