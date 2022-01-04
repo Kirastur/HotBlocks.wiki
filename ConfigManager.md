@@ -26,6 +26,6 @@ Set a new Ruleset. The old Ruleset is thrown away. Existing Modification are sti
     public void reload(CommandSender initiator)
 Triggers a reload of the configuration. The initiator is optional and is only used to send him a success- or failure-message.
 
-### scheduleRedloadFoNextTick()
-    public void scheduleRedloadFoNextTick()
+### scheduleRedloadFoNextTick
+    public void scheduleRedloadFoNextTick(CommandSender initiator)
 Triggers a reload of the configuration on the next Minecraft-Tick. Only used on server-start.
