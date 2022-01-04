@@ -37,3 +37,9 @@ Use this option only if you customize the Java objects itself.
 Default: _false_
 
 Set the debug mode. If enabled, additional messages are printout to the server console. Don't use this feature on a productive server.
+
+### autostart
+Default: _empty string list_
+
+Normally you start HotBlocks for a specific world when your start your game by entering `/hotblocks enable worldname`. 
+But in some scenarios you want to start HotBlocks with serverboot. Here you can enter a list of worldnames which should be Hotblocks-enabled directly from the beginning. This list is checked only once at serverstart.
