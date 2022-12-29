@@ -16,7 +16,7 @@ Check if the world is enabled by having an associated _HotWorld_ object.
 
 ### addHotWorld
     public HotWorld addHotWorld(World world, boolean startInPauseMode) throws HotBlocksException
-Enable a World for HotBlocks functionality by creating the associated _HotWorld_ object. The return value is the new created HotWorld object. All HotWorlds are managed by in internal list in the WorldManager, so you can get this HotWorld object again by calling the _findHotWorld_ API-function. An exception is thrown if is there is already an existing HotWorld for the given world (you can have only one HotWorld object per world).
+Enable a World for HotBlocks functionality by creating the associated _HotWorld_ object. The return value is the new created HotWorld object. All HotWorlds are managed by an internal list in the WorldManager, so you can get this HotWorld object again by calling the _findHotWorld_ API-function. An exception is thrown if is there is already an existing HotWorld for the given world (you can have only one HotWorld object per world).
 
 ### removeHotWorld
     public void removeHotWorld(HotWorld hotWorld)
