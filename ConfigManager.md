@@ -20,7 +20,7 @@ If your plugin wants to use it's own config, you have a simple method to create 
 
 ### replaceConfig
     public void replaceConfig(ConfigSection newConfigSection, CommandSender initiator)
-Set a new Ruleset. The old Ruleset is thrown away. Existing Modification are still using the old rules, the new Ruleset affects only new Modifications. You should call this API-function only if you are requested to do so by receiving a _HotBlocksReloadRequestEvent_, and you have acknowleded this event. If the _initiator_ is set, a short chat-message is sent to him.
+Set a new Ruleset. The old Ruleset is thrown away. Existing Modification are still using the old rules, the new Ruleset affects only new Modifications. You should call this API-function only if you are requested to do so by receiving a _HotBlocksReloadRequestEvent_, and you have acknowledged this event. If the _initiator_ is set, a short chat-message is sent to him.
 
 ### reload
     public void reload(CommandSender initiator)
