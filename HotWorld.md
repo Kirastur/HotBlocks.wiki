@@ -13,7 +13,7 @@ Set the pause mode.
 ### getScoredPlayers
     public List<UUID> getScoredPlayers()
 If you define a _point_ property in the [[Rules]] configuration, the player is awarded with points if he triggers a modification. The points are counted 
-internally. With this function you can get a list of players wich have received points in the current world. You can get the Name of the player by calling `Bukkit.findOfflinePlayer(UUID).getName()`.
+internally. With this function you can get a list of players which have received points in the current world. You can get the Name of the player by calling `Bukkit.findOfflinePlayer(UUID).getName()`.
 
 ### getPlayerScore
     public int getPlayerScore(UUID playerUUID)
