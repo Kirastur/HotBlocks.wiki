@@ -1,5 +1,5 @@
 # Overview
-A HotWorld objects represents the HotBlocks monitor for a specific world. You enable a world for HotBlocks by createing the apropriate HotWorld object (via the _addHotWorld_ API-function). The deactivation is done by _removeHotWorld_. If you need an existing HotWorld object for a specific word, just call  _findHotWorld_ (see [[WorldManager]]).
+A HotWorld objects represents the HotBlocks monitor for a specific world. You enable a world for HotBlocks by creating the appropriate HotWorld object (via the _addHotWorld_ API-function). The deactivation is done by _removeHotWorld_. If you need an existing HotWorld object for a specific word, just call  _findHotWorld_ (see [[WorldManager]]).
 
 # Public functions
 ### isPause
