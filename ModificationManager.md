@@ -24,4 +24,4 @@ Removes a Modification so that the block modification will not occure.
 
 ### cancelModifications
     public int cancelModifications(World world)
-Removes all modification for the given world, so that no block will be modified any more (execpt the Player movemet-check creates new Modifications,  remember to set the Hotworld to _pause_ first).
+Removes all modification for the given world, so that no block will be modified any more (execpt the Player movement-check creates new Modifications,  remember to set the Hotworld to _pause_ first).
