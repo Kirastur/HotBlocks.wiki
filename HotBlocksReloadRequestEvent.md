@@ -6,7 +6,7 @@ A reload of the configuration is initiated when the `/hotblocks reload` command 
     public CommandSender getInitiator()
 The initiator can be used to send him a message when the reload has finished.
 
-### getAcknowledged
+### isAcknowledged
     public boolean getAcknowledged()
 Check if a previous event handler has already acknowleged the reload. HotBlocks can manage only one Ruleset, so you must take care not to overwrite the other plugin's config.
 
