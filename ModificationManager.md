@@ -16,7 +16,7 @@ Check if a given location has a Modification.
 
 ### addModification
     public void addModification(Modification newModification)
-Add a new Modification. A block should ony have only one Modification running at the same time. The normal HotWorld cares about this, but here you are responsible on your own to make sure that only one Modification for the block is running (except you explicitly want these chaotic side-effects). You can create the Modification by directly creating the object or by calling the _HotWorld.generateModification_ function.
+Add a new Modification. A block should only have only one Modification running at the same time. The normal HotWorld cares about this, but here you are responsible on your own to make sure that only one Modification for the block is running (except you explicitly want these chaotic side-effects). You can create the Modification by directly creating the object or by calling the _HotWorld.generateModification_ function.
 
 ### removeModification
     public boolean removeModification(Modification oldModification)
