@@ -4,7 +4,7 @@ With the Modification Manager you can schedule Block modifications. Normally, a 
 # Functions
 ### getModifications
     public List<Modification> getModifications()
-Get a list of all Modifications. Most of the Modification-Properties are controlled by this object. Please see the object-description for more details.
+Get a list of all currently active Modifications. Most of the Modification-Properties are controlled by this object. Please see the object-description for more details.
 
 ### findModification
     public Modification findModification(World world, Coordinate blockCoordinate)
