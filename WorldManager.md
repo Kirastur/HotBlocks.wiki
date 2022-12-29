@@ -1,5 +1,5 @@
 # Overview
-With the World Manager you can enable and disable HotBlocks for a given world. From a technical point of view, an active World is represted by a [[HotWorld]] object. Most of the World-Properties are controlled by this object. Please see the object description for more information about manipulating an individual world.
+With the World Manager you can enable and disable HotBlocks for a given world. From a technical point of view, an active World is represented by a [[HotWorld]] object. Most of the World-Properties are controlled by this object. Please see the object description for more information about manipulating an individual world.
 
 # Functions
 ### getHotWorld
