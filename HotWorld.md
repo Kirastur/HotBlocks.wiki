@@ -56,7 +56,7 @@ Creates a new HotWorld object. You can optionally set the word in pause-mode on 
 
 ### findRule
     public ConfigRule findRule(Player player, Coordinate blockCoordinate, TriggerEvent triggerEvent)
-Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule recieved here can be used to call the _triggerBlock_ funtion to start a Modification with the this rule.
+Find a matching rule. For this a _HotBlocksCheckBlockEvent_ is called. The ConfigRule received here can be used to call the _triggerBlock_ function to start a Modification with the this rule.
 
 ### findDefaultRule
     public ConfigRule findDefaultRule(Player player, Coordinate blockCoordinate, TriggerEvent triggerEvent)
