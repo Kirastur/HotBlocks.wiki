@@ -27,7 +27,7 @@ Disable the HotBlocks functionality for the given world. All Modifications are a
     public boolean checkBlock(Player player, World world, Coordinate blockCoordinate, TriggerEvent triggerEvent)
 Perform a manual check for the given block. The block is identified by its world and [[Coordinate]]. The _triggerEvent_ is the Event which triggers the check (see _listener_ in [[rules]] in config.yml), you can set this to null to match to any event.
 
-The check is aborted if the world is in pause-mode. If you want to ignore the pause, you should call the equivalent function in the HotWorld object. The function returns _true_ if a modification was tiggered, otherwise false.
+The check is aborted if the world is in pause-mode. If you want to ignore the pause, you should call the equivalent function in the HotWorld object. The function returns _true_ if a modification was triggered, otherwise false.
 
 ### checkBlockNext
     public boolean checkBlockNext(Player player, World world, Coordinate blockCoordinate, TriggerEvent triggerEvent)
