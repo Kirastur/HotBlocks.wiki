@@ -1,7 +1,7 @@
 # Overview
 This is the last Event in the flow. After a _Modification_ was triggered, and the lifetime counter of this Modification has reached zero, the block must be changed or removed now.
 
-This Event is the last chance to cancel the modification. No other options than canceling the Event is allowed by your Event Handler. A cancel stops the Modification from beeing executed.
+This Event is the last chance to cancel the modification. No other options than canceling the Event is allowed by your Event Handler. A cancel stops the Modification from being executed.
 
 Hint: The execution itself is part of the Modification-Object. For a custom action you must change the [[Modification]] object and hook into the [[HotBlocksTriggerBlockEvent]]. 
 
