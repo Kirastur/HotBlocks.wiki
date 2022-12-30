@@ -40,7 +40,7 @@ Get the Rule set by a previous event handler.
 
 ### setRule
     public void setRule(ConfigRule newRule)
-Set the Rule. This is the central function for you to hook into the check flow.
+Set a custom Rule. This is the central function for you to hook into the check flow.
 
 ### isCancelled()
     public boolean isCancelled()
