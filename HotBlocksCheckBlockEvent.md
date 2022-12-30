@@ -28,7 +28,7 @@ Get the [[HotWorld]]-object this Check belongs to.
 
 ### getTriggerEvent
     public TriggerEvent getTriggerEvent()
-The triggerEvent is the Event which has triggered the check (see listner in [[rules]]). If this object is _null_, it should match to any Event.
+The triggerEvent is the Event which has triggered the check (see listener in [[rules]]). If this object is _null_, it should match to any Event.
 
 ### hasRule
     public boolean hasRule()
