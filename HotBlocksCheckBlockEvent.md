@@ -8,7 +8,7 @@ You can cancel event which means the internal default algorithm is not executed 
 # Functions
 ### getPlayer
     public Player getPlayer()
-Get the player who steped on the block. If this in _null_, there is no player, and the player-permission in the rule should not be checked.
+Get the player who stepped on the block. If this in _null_, there is no player, and the player-permission in the rule should not be checked.
 
 ### getWorld
     public World getWorld()
