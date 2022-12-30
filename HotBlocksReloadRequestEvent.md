@@ -8,7 +8,7 @@ The initiator can be used to send him a message when the reload has finished.
 
 ### isAcknowledged
     public boolean getAcknowledged()
-Check if a previous event handler has already acknowleged the reload. HotBlocks can manage only one Ruleset, so you must take care not to overwrite the other plugin's config.
+Check if a previous event handler has already acknowledged the reload. HotBlocks can manage only one Ruleset, so you must take care not to overwrite the other plugin's config.
 
 ### acknowledge
     public void acknowledge()
