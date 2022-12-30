@@ -44,7 +44,7 @@ Get the Modification set by a previous event handler.
 
 ### setModification
     public void setModification(Modification newModification)
-Set the Modification. This is the central function for you to hook into the Trigger flow.
+Set a custom Modification. This is the central function for you to hook into the Trigger flow.
 
 ### isCancelled
     public boolean isCancelled()
