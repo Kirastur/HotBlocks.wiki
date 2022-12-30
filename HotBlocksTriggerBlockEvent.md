@@ -7,7 +7,7 @@ The HotBlocksTriggerBlockEvent is sent to create the needed _Modification_. If t
 * Set a custom Notification object (e.g. with special treatment)
 * Update counters and statistics (use EventPriority=MONITOR)
 
-Except you have done some obscure customization in your custom HotWorld-object, you can rely that a Modification is started when the Event was not cancelled.
+Except you have done some obscure customization in your custom HotWorld-object, you can rely that a Modification is started if the Event was not cancelled.
 
 # Functions
 ### getPlayer
