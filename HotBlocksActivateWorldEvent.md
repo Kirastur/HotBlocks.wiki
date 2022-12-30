@@ -26,7 +26,7 @@ Get the HotWorld set by a previous event handler.
 
 ### setHotWorld
     public void setHotWorld(HotWorld newHotWorld)
-Set the new HotWorld object. You can safely override an existing object placed here. A HotBlock objects needs to get activated before it is valid. This is done after the event has finished and no cancel occures.
+Set the new HotWorld object. You can safely override an existing object placed here. A HotWorld objects needs to get activated before it is valid. This is done after the event has finished and no cancel occurs.
 
 ### isCancelled
     public boolean isCancelled()
