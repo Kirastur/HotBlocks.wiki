@@ -1,5 +1,6 @@
 [[Home]]
 * [[Overview]]
+* [[First steps]]
 * [[Plugin Prerequisits]]
 * [[Commands]]
 * [[Permissions]]
