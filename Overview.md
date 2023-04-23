@@ -33,7 +33,7 @@ If you want to build a minigame on top of this I suggest to look at [BetonQuest]
 ## Your first step
 1. We assume the worldname you are using is "world" (which is the default name for new servers)
 2. Place the plugin in the server's plugin folder and restart the server
-3. Enter "hotblocks enable world" on the server console
+3. Enter `hotblocks enable world` on the server console
 4. Log into the server with your player and place a blue concrete block
 5. Jump onto this block
 
