@@ -21,12 +21,14 @@ If you want to build a minigame on top of this I suggest to look at [BetonQuest]
             fromMaterial: BLUE_CONCRETE
             toMaterial: RED_CONCRETE
             lifetime: 1
+            points: 1
             continueModify: true
-            
+       
         ConcreteRed:
             fromMaterial: RED_CONCRETE
             lifetime: 40
             sound: BLOCK_STONE_BREAK
+            listener: Cascade
 
 ## Your first step
 1. We assume the worldname you are using is "world" (which is the default name for new servers)
