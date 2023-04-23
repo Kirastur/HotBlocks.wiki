@@ -25,4 +25,4 @@ A rollback is not implemented. The expected design is that you have a "template"
 In different states of the flow, Minecraft events are send. Please the the detailed description by selecting an event on the right sidebar. There are no chat-messages sent directly to the players.
 
 ## Exceptions
-Every command and Event-Listener has a Java Exception catcher. The exception is dumped to the server console.
+Every command and Event-Listener have a Java Exception catcher. The exception is dumped to the server console.
