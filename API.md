@@ -1,5 +1,5 @@
 ## Maven
-Before you can use the API, you must first include the _HotBlocks_ Artifact into your plugin build. For this you must add the following lines to your _pom.xml_ file.
+Before you can use the API, you must first include the _LibSequence_ Artifact into your plugin build. For this you must add the following lines to your _pom.xml_ file.
 
     <repositories>
         ....
@@ -13,23 +13,23 @@ Before you can use the API, you must first include the _HotBlocks_ Artifact into
 
     <dependencies>
         ....
-        <!--This adds HotBlocks to the build -->
+        <!--This adds LibSequence to the build -->
         <dependency>
             <groupId>de.polarwolf</groupId>
-            <artifactId>HotBlocks</artifactId>
-            <version>2.2</version>
+            <artifactId>LibSequence</artifactId>
+            <version>2.0</version>
             <scope>provided</scope>
         </dependency>
         ....
     </dependencies>
 
 ## API-Provider
-Before you can use the HotBlocksAPI, you must fetch the HotBlocksAPI-Object first.
+Before you can use one of the three parts of LibSequence (Sequencer, Directory and Controller), you must fetch the LibSequenceAPI-Object first.
 
-    HotBlocksAPI hbAPI = HotBlocksProvider.getAPI();
+    LibSequenceAPI lsAPI = LibSequenceProvider.getAPI();
 
-With this API-Object you can execute all functions as described in the following chapters.
+With this API-Object you get access to the three module-specific APIs, so you can execute all functions as described in the following chapters.
 
-Internally the plugin is divided into sections called "Managers". The HotBlocksAPI is a comprehensive function-library presenting access to all the functions exported by the different managers.
+Internally the plugin is divided into sections called "Managers". The LibSequenceAPI is a comprehensive function-library presenting access to all the functions exported by the different managers.
 
 Please see the sidebar on the right to select a topic.
